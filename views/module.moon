@@ -16,6 +16,9 @@ class Module extends require "widgets.page"
           @term_snippet "luarocks install --server=#{root\source_url @, true} #{@module.name}"
         else
           @term_snippet "luarocks install #{@module.name}"
+    else
+      div class: "installer", ->
+        @term_snippet "luarocks install #{@user.slug}/#{@module.name}"
 
   dev_only: =>
     return false unless next @versions
