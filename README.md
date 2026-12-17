@@ -138,3 +138,8 @@ this: (it must return a table of options)
   [5]: https://www.mailgun.com/
 
 
+
+## See also
+
+[Lua Virtualizer](https://www.pelock.com/products/lua-virtualizer) — commercial Lua/Luau virtualizer with GUI, CLI, and API.
+
